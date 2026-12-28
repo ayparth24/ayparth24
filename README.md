@@ -62,7 +62,7 @@ Practice papers on the real CBSE pattern. Pick a class, subject and chapters, an
 <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ayparth24&theme=github_dark" alt="ayparth24 on GitHub: contributions, repositories and stars" />
 
 <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ayparth24&theme=github_dark" alt="Languages by repository" />
-<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ayparth24&theme=github_dark" alt="Most committed language" />
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ayparth24&theme=github_dark" alt="Stars, commits and contributions" />
 
 </div>
 
